@@ -11,6 +11,15 @@
   <img src="https://skillicons.dev/icons?i=java,cpp,html,css,js,git,github,vscode&perline=8" height="35"/>
 </p>
 
+<h3 align="center">📊 GitHub Statistics</h3>
+
+<p align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=AYUSHTIWARIX18&show_icons=true&theme=tokyonight&hide_border=true" />
+
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AYUSHTIWARIX18&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+
 # Hi, I'm Ayush Tiwari 👋
 
 🎓 Information Technology Student at SIRT, Bhopal
