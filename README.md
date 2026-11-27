@@ -1,3 +1,7 @@
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Ayush+Tiwari;Java+%7C+C%2B%2B+Developer;Learning+DSA+%26+Web+Development;Future+Software+Engineer" />
+</p>
 # Hi, I'm Ayush Tiwari 👋
 
 🎓 Information Technology Student at SIRT, Bhopal
