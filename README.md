@@ -4,16 +4,11 @@
 </p>
 
 
-<h2 align="center">⚡ Tech Stack & Tools</h2>
+
+<h3 align="center">Tech Stack</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,cpp,html,css,js,git,github,vscode,idea&theme=dark" />
-</p>
-
-<h3 align="center">📚 Currently Learning</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,cpp,html,css,js&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,cpp,html,css,js,git,github,vscode&perline=8" height="35"/>
 </p>
 
 # Hi, I'm Ayush Tiwari 👋
