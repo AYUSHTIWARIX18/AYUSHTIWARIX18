@@ -22,7 +22,7 @@
 <h3 align="center">🔥 Contribution Graph</h3>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AYUSHTIWARIX18&theme=tokyo-night&hide_border=true" width="95%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AYUSHTIWARIX18&theme=tokyo-night&hide_border=true" width="95%" />
 </p>
 
 
