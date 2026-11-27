@@ -16,7 +16,6 @@
   <img src="https://skillicons.dev/icons?i=java,cpp,html,css,js&theme=dark" />
 </p>
 
-
 # Hi, I'm Ayush Tiwari 👋
 
 🎓 Information Technology Student at SIRT, Bhopal
