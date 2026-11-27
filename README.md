@@ -19,6 +19,14 @@
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AYUSHTIWARIX18&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
+<h3 align="center">🔥 Contribution Graph</h3>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AYUSHTIWARIX18&theme=tokyo-night&hide_border=true" width="95%" />
+</p>
+
+
+
 
 # Hi, I'm Ayush Tiwari 👋
 
