@@ -25,6 +25,13 @@
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AYUSHTIWARIX18&theme=tokyo-night&hide_border=true" width="95%" />
 </p>
 
+<h3 align="center">🐍 Contribution Snake</h3>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AYUSHTIWARIX18/AYUSHTIWARIX18/output/github-contribution-grid-snake.svg" width="100%" />
+</p>
+
+
 
 
 
