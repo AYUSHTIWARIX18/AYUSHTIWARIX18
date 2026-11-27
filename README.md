@@ -29,6 +29,17 @@
   <img src="https://raw.githubusercontent.com/AYUSHTIWARIX18/AYUSHTIWARIX18/output/github-contribution-grid-snake.svg" width="100%" />
 </p>
 
+<h2 align="center">🙋‍♂️ About Me</h2>
+
+<p align="center">
+  🎓 IT Student at SIRT Bhopal<br>
+  💻 Learning Java & C++<br>
+  🌱 Exploring Data Structures & Algorithms<br>
+  🌐 Learning Web Development<br>
+  🎯 Working towards becoming a Software Developer
+</p>
+
+
 <h3 align="center">👀 Profile Visitors</h3>
 
 <p align="center">
