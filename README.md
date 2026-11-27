@@ -3,11 +3,19 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Ayush+Tiwari;Java+%7C+C%2B%2B+Developer;Learning+DSA+%26+Web+Development;Future+Software+Engineer" />
 </p>
 
-<h2 align="center">💻 Languages & Technologies</h2>
+
+<h2 align="center">⚡ Tech Stack & Tools</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,cpp,html,css,js,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=java,cpp,html,css,js,git,github,vscode,idea&theme=dark" />
 </p>
+
+<h3 align="center">📚 Currently Learning</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,cpp,html,css,js&theme=dark" />
+</p>
+
 
 # Hi, I'm Ayush Tiwari 👋
 
