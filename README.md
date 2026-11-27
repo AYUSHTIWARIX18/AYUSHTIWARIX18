@@ -29,6 +29,12 @@
   <img src="https://raw.githubusercontent.com/AYUSHTIWARIX18/AYUSHTIWARIX18/output/github-contribution-grid-snake.svg" width="100%" />
 </p>
 
+<h3 align="center">👀 Profile Visitors</h3>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=AYUSHTIWARIX18&label=Profile%20Views&color=blueviolet&style=flat" />
+</p>
+
 
 
 
