@@ -1,4 +1,29 @@
-## Hi there 👋
+# Hi, I'm Ayush Tiwari 👋
+
+🎓 Information Technology Student at SIRT, Bhopal
+
+💻 Learning Java and C++
+
+🌱 Currently exploring Data Structures & Algorithms and Web Development.
+
+🎯 Goal: Become a skilled Software Developer.
+
+### Connect With Me
+- GitHub: [AYUSHTIWARIX18](https://github.com/AYUSHTIWARIX18)
+- LinkedIn: [My LinkedIn](https://www.linkedin.com/in/ayushtiwari1801/)
+
+### Languages & Technologies
+- Java
+- C++
+- HTML
+- CSS
+- JavaScript (Learning)
+
+### Coding Practice
+- LeetCode
+- GeeksForGeeks
+
+
 
 <!--
 **AYUSHTIWARIX18/AYUSHTIWARIX18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
